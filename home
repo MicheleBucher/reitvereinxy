@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reitverein XY</title>
+  <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css">
+</head>
+<body>
+
+  <main>
+    <header>
+      <search>
+        <form action="/suche" method="get">
+          <label for="site-search">Suche:</label>
+          <input type="search" id="site-search" name="q" placeholder="Suchbegriff eingeben">
+          <button type="submit">Suchen</button>
+        </form>
+      </search>
+      <h1>Reitverein XY</h1>
+      <nav>
+        <ul>
+          <li><a href="#">Aktuelles</a></li>
+          <li><a href="#">Events</a></li>
+          <li><a href="#">Fotos</a></li>
+          <li><a href="#">Verein</a></li>
+          <li><a href="#">Kontakt</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section>
+      <h2>Aktuelles</h2>
+
+      <article>
+        <h3>Top Resultat für Blue und Anna Meier am Concours in Schwyz</h3>
+        <p>Kurzer Text zum Artikel …</p>
+        <footer>
+          <p><a href="#" rel="tag">Concours</a></p>
+          <address>Autor XY</address>
+          <time datetime="2025-08-19">19.08.2025</time>
+        </footer>
+      </article>
+
+      <article>
+        <h3>Neue Fohlen an der Auktion im September 2025</h3>
+        <p>Nicht verpassen und für die Zukunft dein Top-Pferd sichern …</p>
+        <footer>
+          <p><a href="#" rel="tag">Fohlenauktion</a></p>
+          <address>Autor XY</address>
+          <time datetime="2025-08-17">17.08.2025</time>
+        </footer>
+      </article>
+
+      <article>
+        <h3>Top-Resultate unserer Vereinsmitglieder</h3>
+        <p>Kurzer Text zum Artikel …</p>
+        <footer>
+          <p><a href="#" rel="tag">Schweizermeisterschaften Springen</a></p>
+          <address>Autor XY</address>
+          <time datetime="2025-08-13">13.08.2025</time>
+        </footer>
+      </article>
+
+      <article>
+        <h3>Erfahre im Interview wie Florian seine Pferde trainiert</h3>
+        <p>Kurzer Text zum Interview …</p>
+        <footer>
+          <p><a href="#" rel="tag">Interview</a></p>
+          <address>Autor XY</address>
+          <time datetime="2025-08-11">11.08.2025</time>
+        </footer>
+      </article>
+    </section>
+
+    <section>
+      <h2>Events</h2>
+
+      <article>
+        <h3>Lerne bei der Dressur-Trainerin Anna Meier</h3>
+        <footer>
+          <p><a href="#" rel="tag">Dressur-Kurse</a></p>
+          <address>Reithalle Dagmersellen</address>
+          <time datetime="2025-10-08">10.08.–10.11.2025</time>
+        </footer>
+      </article>
+
+      <article>
+        <h3>Messe dich mit deinen Vereinskolleg:innen</h3>
+        <footer>
+          <p><a href="#" rel="tag">Vereinsmeisterschaften 2025</a></p>
+          <address>Reitplatz Ruswil</address>
+          <time datetime="2025-09-10">10.09.2025</time>
+        </footer>
+      </article>
+
+      <article>
+        <h3>Fliege hoch bei Trainer Hans Muster</h3>
+        <footer>
+          <p><a href="#" rel="tag">Spring-Kurse</a></p>
+          <address>Reitplatz Ruswil</address>
+          <time datetime="2025-10-08">10.08.–10.11.2025</time>
+        </footer>
+      </article>
+
+      <article>
+        <h3>Gutes Essen und Trinken und gemeinsamer Plausch</h3>
+        <footer>
+          <p><a href="#" rel="tag">Vereins-Plausch</a></p>
+          <address>Sporthalle Wolhusen</address>
+          <time datetime="2025-10-20">20.10.2025</time>
+        </footer>
+      </article>
+    </section>
+
+    <section>
+      <h2>Eindrücke der letzten Monate</h2>
+
+      <figure>
+        <img src="becherspringen.jpg" alt="Becherspringen 2025">
+        <figcaption>Becherspringen 2025</figcaption>
+      </figure>
+
+      <figure>
+        <img src="vereinstraining-juli.jpg" alt="Vereinstraining Juli 2025">
+        <figcaption>Vereinstraining Juli 2025</figcaption>
+      </figure>
+
+      <figure>
+        <img src="vereinsausflug-juni.jpg" alt="Vereinsausflug Juni 2025">
+        <figcaption>Vereinsausflug Juni 2025</figcaption>
+      </figure>
+    </section>
+
+    <footer>
+      <p><strong>Reitverein XY</strong></p>
+      <nav>
+        <ul>
+          <li><a href="#">Über uns</a></li>
+          <li><a href="#">AGB</a></li>
+          <li><a href="#">Datenschutz</a></li>
+          <li><a href="#">Cookies</a></li>
+        </ul>
+      </nav>
+    </footer>
+
+  </main>
+
+</body>
+</html>
